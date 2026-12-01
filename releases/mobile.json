@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 1048,
-  "versionName": "0.33.1",
-  "apkUrl": "https://github.com/alkevintan/MrSensible-releases/releases/download/build-48/mrsensible-mobile-1048.apk",
-  "sizeBytes": 40159335,
-  "sha256": "1a268dc054a1d575cf82b32f1c3bc86d9b00fd6cc6ea05e73e8d2364d6e820a0",
+  "latestVersionCode": 1049,
+  "versionName": "0.33.2",
+  "apkUrl": "https://github.com/alkevintan/MrSensible-releases/releases/download/build-49/mrsensible-mobile-1049.apk",
+  "sizeBytes": 40161570,
+  "sha256": "2f2975dc483e739adcac35efe15d700d3f9ee7623cb572b587cec64068d9d11b",
   "notes": "",
   "minSupportedVersionCode": 0,
-  "publishedAt": 1796135731670
+  "publishedAt": 1796162948983
 }
