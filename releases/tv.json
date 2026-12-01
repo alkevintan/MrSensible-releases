@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 1047,
-  "versionName": "0.32.0",
-  "apkUrl": "https://github.com/alkevintan/MrSensible-releases/releases/download/build-47/mrsensible-tv-1047.apk",
-  "sizeBytes": 36861719,
-  "sha256": "cab74d4d382db48b89ebaa1f977f949852aff7187b00f218b962a76ed7637f47",
+  "latestVersionCode": 1048,
+  "versionName": "0.32.1",
+  "apkUrl": "https://github.com/alkevintan/MrSensible-releases/releases/download/build-48/mrsensible-tv-1048.apk",
+  "sizeBytes": 36862480,
+  "sha256": "aff95b9e6ee97a8563306e92ed593f0c1dc1eb083fd761c294307fa7b4e9e529",
   "notes": "",
   "minSupportedVersionCode": 0,
-  "publishedAt": 1796130093779
+  "publishedAt": 1796135731670
 }
