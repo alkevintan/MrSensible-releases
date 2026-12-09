@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T05:48:43+00:00",
+  "generatedAt": "2026-12-09T02:56:06+00:00",
   "shows": [
     {
       "id": "sigabo",
@@ -2445,6 +2445,27 @@
             {
               "id": "Fs6O0JqwKD0",
               "sec": 190
+            }
+          ],
+          "partCount": 3,
+          "complete": true
+        },
+        {
+          "key": "e122",
+          "episode": 122,
+          "airDate": "2026-12-08",
+          "parts": [
+            {
+              "id": "jvya2xiknFA",
+              "sec": 496
+            },
+            {
+              "id": "wZ42gtSLPQk",
+              "sec": 539
+            },
+            {
+              "id": "jkvCM6Jf11g",
+              "sec": 575
             }
           ],
           "partCount": 3,
@@ -6594,19 +6615,19 @@
           "airDate": "2026-12-04",
           "parts": [
             {
-              "id": "ycqb-xloRxg",
+              "id": "vI-OJ4epGkY",
               "sec": 621
             },
             {
-              "id": "eOWKUJDNJPI",
+              "id": "_1KkcSbyQnA",
               "sec": 245
             },
             {
-              "id": "9NlFOVhBWpA",
+              "id": "A7pCqhXqHrE",
               "sec": 185
             },
             {
-              "id": "gm3yGbIN5ks",
+              "id": "3tcD4Mx4_rc",
               "sec": 150
             }
           ],
@@ -6619,20 +6640,45 @@
           "airDate": "2026-12-07",
           "parts": [
             {
-              "id": "vrwMBkc9No4",
+              "id": "y_KYkU8wzVE",
               "sec": 464
             },
             {
-              "id": "EpNHLAwxEhE",
+              "id": "CzN77CF5B3w",
               "sec": 305
             },
             {
-              "id": "siERdK2aJNE",
+              "id": "457qYZZEznI",
               "sec": 327
             },
             {
-              "id": "OTqcp5RmTzE",
+              "id": "tMa9SJ78nlg",
               "sec": 126
+            }
+          ],
+          "partCount": 4,
+          "complete": true
+        },
+        {
+          "key": "e171",
+          "episode": 171,
+          "airDate": "2026-12-08",
+          "parts": [
+            {
+              "id": "WHoYUV0tqz8",
+              "sec": 314
+            },
+            {
+              "id": "hRoA7SqG6Ks",
+              "sec": 267
+            },
+            {
+              "id": "IWIfvju9vmM",
+              "sec": 398
+            },
+            {
+              "id": "m5WgjLDCPew",
+              "sec": 161
             }
           ],
           "partCount": 4,
@@ -11182,23 +11228,23 @@
           "airDate": "2026-12-04",
           "parts": [
             {
-              "id": "J2mblUv7mU4",
+              "id": "Ql5i_V4QcnI",
               "sec": 878
             },
             {
-              "id": "jT-naNl0BRc",
+              "id": "2ZaX_Im-2OQ",
               "sec": 2689
             },
             {
-              "id": "PmuX78jljxQ",
+              "id": "o1QJ2iEiO_A",
               "sec": 1067
             },
             {
-              "id": "iTGaupHkwfs",
+              "id": "xb-ubmoBwis",
               "sec": 1434
             },
             {
-              "id": "Yk_zgJLZeVw",
+              "id": "8kA98S0pLOg",
               "sec": 396
             }
           ],
@@ -11211,15 +11257,15 @@
           "airDate": "2026-12-05",
           "parts": [
             {
-              "id": "-mzctAyeAeo",
+              "id": "uoo6utyhreY",
               "sec": 4200
             },
             {
-              "id": "dtLYekWgiKY",
+              "id": "vqKn8eKsoEI",
               "sec": 770
             },
             {
-              "id": "JQD_FJqGE5A",
+              "id": "YUIL6wd8Puc",
               "sec": 410
             }
           ],
@@ -11232,24 +11278,53 @@
           "airDate": "2026-12-07",
           "parts": [
             {
-              "id": "s0v-lXpg6v4",
+              "id": "sDJAIZriYuQ",
               "sec": 1030
             },
             {
-              "id": "Xj7BMmgulJs",
+              "id": "4jDW5DPrJms",
               "sec": 3466
             },
             {
-              "id": "IBZNK1oVAWA",
+              "id": "aF77700TUbM",
               "sec": 363
             },
             {
-              "id": "Wv8K0VkjhpM",
+              "id": "daiJcs6I0Rc",
               "sec": 1411
             },
             {
-              "id": "fS9VweKDUQc",
+              "id": "dcz3-GY1p8A",
               "sec": 444
+            }
+          ],
+          "partCount": 5,
+          "complete": true
+        },
+        {
+          "key": "2026-12-08",
+          "episode": null,
+          "airDate": "2026-12-08",
+          "parts": [
+            {
+              "id": "wqe_SVhQ2as",
+              "sec": 1230
+            },
+            {
+              "id": "0QJM8y425Bw",
+              "sec": 3113
+            },
+            {
+              "id": "VmLIRnVnano",
+              "sec": 389
+            },
+            {
+              "id": "iSgmaUGPaqg",
+              "sec": 1301
+            },
+            {
+              "id": "VpwcJXjogco",
+              "sec": 430
             }
           ],
           "partCount": 5,
@@ -17422,23 +17497,23 @@
           "airDate": "2026-12-04",
           "parts": [
             {
-              "id": "DBBAuA87WXU",
+              "id": "uYcOL2X7_ZE",
               "sec": 451
             },
             {
-              "id": "ozBFd6TRd6w",
+              "id": "2EOaIH-A_Rc",
               "sec": 321
             },
             {
-              "id": "Etuon6WmRzM",
+              "id": "QtQD8OGBI_k",
               "sec": 282
             },
             {
-              "id": "-jtKB7yhoaE",
+              "id": "WjfvpuQ27V0",
               "sec": 303
             },
             {
-              "id": "l5OLh1ma8Vc",
+              "id": "znmpaMlBzP0",
               "sec": 266
             }
           ],
@@ -17451,23 +17526,23 @@
           "airDate": "2026-12-04",
           "parts": [
             {
-              "id": "8d6TcMpZItg",
+              "id": "OAKzMSQDKHU",
               "sec": 565
             },
             {
-              "id": "rM0I5m7AhHI",
+              "id": "UhcOgPq_FnA",
               "sec": 320
             },
             {
-              "id": "ZlKhYZoWWRY",
+              "id": "l1EMr-LhDM4",
               "sec": 381
             },
             {
-              "id": "UteUFQW-WEw",
+              "id": "lnpBi2WJ_fs",
               "sec": 267
             },
             {
-              "id": "I2txdUAN3Xk",
+              "id": "qomApf6_O1U",
               "sec": 424
             }
           ],
@@ -35888,19 +35963,19 @@
           "airDate": "2026-12-05",
           "parts": [
             {
-              "id": "B1P5w9vxpwg",
+              "id": "RL-4m-4ptsI",
               "sec": 361
             },
             {
-              "id": "BUWuo6HpqE4",
+              "id": "Y3FSpoR2ScA",
               "sec": 223
             },
             {
-              "id": "VsmxcAW0GE4",
+              "id": "F1Oiyk98VlA",
               "sec": 366
             },
             {
-              "id": "qOtxfWo0zUk",
+              "id": "tHnTbz0YJmg",
               "sec": 233
             }
           ],
@@ -35913,19 +35988,19 @@
           "airDate": "2026-12-05",
           "parts": [
             {
-              "id": "Z3uayw8Idyk",
+              "id": "5Sh9eBLeA7U",
               "sec": 289
             },
             {
-              "id": "11Mhmskeif8",
+              "id": "WABDv198Jxo",
               "sec": 190
             },
             {
-              "id": "zokNBl5IJo4",
+              "id": "jfq4m99eynw",
               "sec": 435
             },
             {
-              "id": "Yx1D5YtqRi0",
+              "id": "G6vtIALIUXI",
               "sec": 232
             }
           ],
@@ -35938,19 +36013,19 @@
           "airDate": "2026-12-05",
           "parts": [
             {
-              "id": "LyQ68lcrOmE",
+              "id": "_USCq_Fh0_w",
               "sec": 372
             },
             {
-              "id": "sAjFCYvzpak",
+              "id": "bvLy6nAVGBo",
               "sec": 549
             },
             {
-              "id": "Ca5qaKSMkKA",
+              "id": "E_4N3wf_qMM",
               "sec": 200
             },
             {
-              "id": "w9QIgkNmmHw",
+              "id": "owfxMFWvL0o",
               "sec": 171
             }
           ],
