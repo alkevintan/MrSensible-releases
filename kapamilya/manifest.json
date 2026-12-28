@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T09:57:08+00:00",
+  "generatedAt": "2026-12-28T20:54:40+00:00",
   "shows": [
     {
       "id": "sigabo",
@@ -12008,6 +12008,31 @@
             }
           ],
           "partCount": 5,
+          "complete": true
+        },
+        {
+          "key": "2026-12-28",
+          "episode": null,
+          "airDate": "2026-12-28",
+          "parts": [
+            {
+              "id": "ZDZshXB29Hc",
+              "sec": 940
+            },
+            {
+              "id": "JiPr5Ei0GHo",
+              "sec": 934
+            },
+            {
+              "id": "HPgZTajgOjY",
+              "sec": 3554
+            },
+            {
+              "id": "TNKTHNoYcuQ",
+              "sec": 409
+            }
+          ],
+          "partCount": 4,
           "complete": true
         }
       ],
