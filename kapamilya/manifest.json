@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:46:24+00:00",
+  "generatedAt": "2026-12-31T15:26:11+00:00",
   "shows": [
     {
       "id": "sigabo",
@@ -12066,27 +12066,52 @@
           "airDate": "2026-12-30",
           "parts": [
             {
-              "id": "WqfNa8tttZs",
+              "id": "AYR2Gtg_Xtk",
               "sec": 672
             },
             {
-              "id": "eCaRkFq0ybA",
+              "id": "R2dUCkeZ-Iw",
               "sec": 1227
             },
             {
-              "id": "m7JN-pQoZsM",
+              "id": "KIEZcHX2jpI",
               "sec": 724
             },
             {
-              "id": "js9xpna0MnQ",
+              "id": "HlRtf3b717Q",
               "sec": 2307
             },
             {
-              "id": "wqXKWudXYNA",
+              "id": "3Jw8Xtkfhzc",
               "sec": 827
             }
           ],
           "partCount": 5,
+          "complete": true
+        },
+        {
+          "key": "2026-12-31",
+          "episode": null,
+          "airDate": "2026-12-31",
+          "parts": [
+            {
+              "id": "_T1prBn-t9g",
+              "sec": 895
+            },
+            {
+              "id": "f9JJQ6x-OF0",
+              "sec": 4163
+            },
+            {
+              "id": "qY-20RgR0tw",
+              "sec": 353
+            },
+            {
+              "id": "DH5bRrFTTtI",
+              "sec": 53
+            }
+          ],
+          "partCount": 4,
           "complete": true
         }
       ],
