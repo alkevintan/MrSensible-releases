@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T11:23:53+00:00",
+  "generatedAt": "2027-01-01T20:00:30+00:00",
   "shows": [
     {
       "id": "sigabo",
@@ -12112,6 +12112,35 @@
             }
           ],
           "partCount": 4,
+          "complete": true
+        },
+        {
+          "key": "2027-01-01",
+          "episode": null,
+          "airDate": "2027-01-01",
+          "parts": [
+            {
+              "id": "xNkrTAVA2lg",
+              "sec": 996
+            },
+            {
+              "id": "n9A_wNjzJxg",
+              "sec": 2576
+            },
+            {
+              "id": "r2Ut6thAmTc",
+              "sec": 393
+            },
+            {
+              "id": "LCDs4fdMzck",
+              "sec": 1814
+            },
+            {
+              "id": "uOvvl3CFvQ4",
+              "sec": 1146
+            }
+          ],
+          "partCount": 5,
           "complete": true
         }
       ],
