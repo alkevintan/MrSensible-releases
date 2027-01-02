@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:17:36+00:00",
+  "generatedAt": "2027-01-02T07:54:57+00:00",
   "shows": [
     {
       "id": "sigabo",
@@ -12041,19 +12041,19 @@
           "airDate": "2026-12-29",
           "parts": [
             {
-              "id": "bNmOLFYhNbA",
+              "id": "g_f46uHgDpQ",
               "sec": 780
             },
             {
-              "id": "Y6iKtKopQ1Q",
+              "id": "k0LOmCM-mF4",
               "sec": 3650
             },
             {
-              "id": "3tq1PP0X9r0",
+              "id": "9JL0vAMsWEQ",
               "sec": 414
             },
             {
-              "id": "A_Mg7pL6xSo",
+              "id": "T-eCYwbBvm4",
               "sec": 234
             }
           ],
@@ -37365,6 +37365,56 @@
             {
               "id": "GHwRK3qsknc",
               "sec": 167
+            }
+          ],
+          "partCount": 4,
+          "complete": true
+        },
+        {
+          "key": "e294",
+          "episode": 294,
+          "airDate": "2027-01-02",
+          "parts": [
+            {
+              "id": "UtC7tYrkGFA",
+              "sec": 336
+            },
+            {
+              "id": "snDUZxQ-xOs",
+              "sec": 275
+            },
+            {
+              "id": "Tk1OeV56Irs",
+              "sec": 377
+            },
+            {
+              "id": "Ah80ZJCSZCg",
+              "sec": 213
+            }
+          ],
+          "partCount": 4,
+          "complete": true
+        },
+        {
+          "key": "e295",
+          "episode": 295,
+          "airDate": "2027-01-02",
+          "parts": [
+            {
+              "id": "qIVgTVeNu0A",
+              "sec": 264
+            },
+            {
+              "id": "UaHV3gYhMl8",
+              "sec": 282
+            },
+            {
+              "id": "HYk3R6jcnJ8",
+              "sec": 458
+            },
+            {
+              "id": "2DZGjVWsBZ8",
+              "sec": 103
             }
           ],
           "partCount": 4,
