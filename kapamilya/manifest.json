@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T07:54:57+00:00",
+  "generatedAt": "2027-01-02T15:28:37+00:00",
   "shows": [
     {
       "id": "sigabo",
@@ -12120,24 +12120,53 @@
           "airDate": "2027-01-01",
           "parts": [
             {
-              "id": "xNkrTAVA2lg",
+              "id": "VNAoDh9sPfY",
               "sec": 996
             },
             {
-              "id": "n9A_wNjzJxg",
+              "id": "XkSjrgEyHWc",
               "sec": 2576
             },
             {
-              "id": "r2Ut6thAmTc",
+              "id": "iVl5S8Ml1r0",
               "sec": 393
             },
             {
-              "id": "LCDs4fdMzck",
+              "id": "hsejhskSFVg",
               "sec": 1814
             },
             {
-              "id": "uOvvl3CFvQ4",
+              "id": "_LA8TB76PLU",
               "sec": 1146
+            }
+          ],
+          "partCount": 5,
+          "complete": true
+        },
+        {
+          "key": "2027-01-02",
+          "episode": null,
+          "airDate": "2027-01-02",
+          "parts": [
+            {
+              "id": "1Z2bbBFTnTk",
+              "sec": 867
+            },
+            {
+              "id": "4Yz0K5bNsnE",
+              "sec": 2530
+            },
+            {
+              "id": "lvlqq_Naooc",
+              "sec": 511
+            },
+            {
+              "id": "yRBQoVXRuxI",
+              "sec": 2184
+            },
+            {
+              "id": "O5UnLRYlMY0",
+              "sec": 516
             }
           ],
           "partCount": 5,
@@ -37415,6 +37444,31 @@
             {
               "id": "2DZGjVWsBZ8",
               "sec": 103
+            }
+          ],
+          "partCount": 4,
+          "complete": true
+        },
+        {
+          "key": "e296",
+          "episode": 296,
+          "airDate": "2027-01-02",
+          "parts": [
+            {
+              "id": "xE8qDGeSWTE",
+              "sec": 484
+            },
+            {
+              "id": "NmNo0Tk64MA",
+              "sec": 223
+            },
+            {
+              "id": "wpptfKho8ok",
+              "sec": 214
+            },
+            {
+              "id": "pLVxDL9yKjo",
+              "sec": 186
             }
           ],
           "partCount": 4,
